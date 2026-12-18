@@ -4,6 +4,15 @@
 
 > Final Year Project, BSc (Hons) Computer Science, Technological University Dublin
 
+## Project Documentation
+
+Developed as part of my BSc (Hons) in Computer Science at TU Dublin (First Class Honours, 2026).
+
+The report covers requirements analysis, system architecture, software development, geospatial
+data analysis, cloud deployment and testing.
+
+[View Full Project Report (PDF)](StayAndTrek_FYP_Report.pdf)
+
 ## Portfolio Highlights
 
 - Search and explore **1,000+ trail records** and **2,000+ accommodation records**.
